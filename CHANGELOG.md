@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased — P0.2 publication candidate
+## v0.1.0-experimental.1 — P0.2 publication candidate
 
 - Added English and Brazilian Portuguese setup documentation, architecture, collection guidance, and security policy.
 - Expanded CI to Windows and Linux with pinned GitHub Actions and real Chromium checks.
