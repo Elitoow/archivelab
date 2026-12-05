@@ -1,0 +1,4 @@
+# Runtime requirements plus optional browser validation tools.
+-r requirements.txt
+# playwright is used by tests/capture_chromium.py; install a matching Chromium separately.
+

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b31">
+  <meta name="description" content="Static preview of ArchiveLab using an original synthetic document collection.">
+  <title>ArchiveLab — Static Synthetic Preview</title>
+  <link rel="stylesheet" href="assets/preview.css">
+  <script src="preview.js" defer></script>
+</head>
+<body>
+  <header><a class="brand" href="./"><span class="star">✦</span><span><strong>ARCHIVELAB</strong><small>Offline Digital Library &amp; Document Search Engine</small></span></a><span class="badge">STATIC SYNTHETIC PREVIEW</span></header>
+  <main>
+    <section class="hero"><p class="eyebrow">PUBLIC DEMONSTRATION · FICTIONAL CONTENT</p><h1>A small window into a local library.</h1><p>This static preview searches a prebuilt JSON index of original synthetic PDFs. It does not run Python, SQLite, or the full offline application.</p></section>
+    <section class="search"><label for="query">Search demonstration documents</label><div class="search-row"><input id="query" type="search" placeholder="Try rotor, timestep, fatigue…"><select id="category"><option value="">All categories</option></select><button id="search-button">Search</button></div><label class="check"><input type="checkbox" id="exact"> Exact phrase</label></section>
+    <section class="columns"><div><div class="section-title"><div><p class="eyebrow">SYNTHETIC COLLECTION</p><h2 id="collection-title">Loading collection…</h2></div></div><p id="collection-description"></p><div id="categories" class="categories"></div></div><aside class="facts"><p class="eyebrow">INDEX</p><p><strong id="doc-count">—</strong><span>documents</span></p><p><strong id="page-count">—</strong><span>pages</span></p><p><strong id="category-count">—</strong><span>categories</span></p><p class="note">No content from any private collection is included.</p></aside></section>
+    <section><div class="section-title"><div><p class="eyebrow" id="results-label">COLLECTION CONTENTS</p><h2>Documents</h2></div></div><div id="results" class="results"></div></section>
+    <footer>This static preview is separate from the Python + SQLite application. For personal collections, run ArchiveLab locally.</footer>
+  </main>
+</body>
+</html>

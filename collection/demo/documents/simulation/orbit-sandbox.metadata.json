@@ -1,0 +1,17 @@
+{
+  "title": "Orbit Sandbox Experiment",
+  "category": "Simulation",
+  "author": "ArchiveLab Demo Team",
+  "date": "2026-12-05",
+  "revision": "demo-1",
+  "keywords": [
+    "orbit",
+    "simulation",
+    "timestep"
+  ],
+  "description": "A fictional simulation notebook for a toy orbital sandbox.",
+  "metadata": {
+    "collection": "Synthetic demonstration",
+    "source": "Original generated sample"
+  }
+}

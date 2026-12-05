@@ -1,0 +1,19 @@
+# Python and local state
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+state/*
+collection/*/search.sqlite
+collection/*/collection.json
+collection/*/static-preview.json
+collection/*/archivelab-index-*.sqlite*
+!collection/demo/search.sqlite
+!collection/demo/collection.json
+.DS_Store
+Thumbs.db
+/captures/
+/reports/
+/ArchiveLab_P01_*.zip
+/ArchiveLab_P01_*.sha256

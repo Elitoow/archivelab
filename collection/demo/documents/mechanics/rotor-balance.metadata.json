@@ -1,0 +1,17 @@
+{
+  "title": "Rotor Balance Field Guide",
+  "category": "Mechanics",
+  "author": "ArchiveLab Demo Team",
+  "date": "2026-12-05",
+  "revision": "demo-1",
+  "keywords": [
+    "rotor",
+    "balance",
+    "vibration"
+  ],
+  "description": "A fictional workshop guide to balancing a small rotor assembly.",
+  "metadata": {
+    "collection": "Synthetic demonstration",
+    "source": "Original generated sample"
+  }
+}

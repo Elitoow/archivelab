@@ -1,0 +1,17 @@
+{
+  "title": "Offline Indexer Maintenance Notes",
+  "category": "Software",
+  "author": "ArchiveLab Demo Team",
+  "date": "2026-12-05",
+  "revision": "demo-1",
+  "keywords": [
+    "sqlite",
+    "search",
+    "index"
+  ],
+  "description": "A fictional software note about rebuilding a local full-text index.",
+  "metadata": {
+    "collection": "Synthetic demonstration",
+    "source": "Original generated sample"
+  }
+}

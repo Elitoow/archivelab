@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "collection_id": "archivelab-synthetic-demo",
+  "title": "ArchiveLab Synthetic Demonstration Collection",
+  "description": "Original fictional technical records for offline search and PDF-reader demonstration.",
+  "demonstration": true,
+  "metadata_fields": [
+    {
+      "key": "author",
+      "label": "Author"
+    },
+    {
+      "key": "date",
+      "label": "Date"
+    },
+    {
+      "key": "revision",
+      "label": "Revision"
+    },
+    {
+      "key": "keywords",
+      "label": "Keywords"
+    },
+    {
+      "key": "description",
+      "label": "Description"
+    }
+  ],
+  "categories": [
+    "Engineering",
+    "Fictional Project History",
+    "Mechanics",
+    "Simulation",
+    "Software"
+  ],
+  "documents": [
+    {
+      "document_id": "2052c5509c782d52ed60",
+      "title": "Beam Fatigue Design Memo",
+      "category": "Engineering",
+      "author": "ArchiveLab Demo Team",
+      "date": "2026-12-05",
+      "revision": "demo-1",
+      "keywords": [
+        "beam",
+        "fatigue",
+        "strain"
+      ],
+      "description": "A fictional engineering memo about a laboratory beam test.",
+      "metadata": {
+        "collection": "Synthetic demonstration",
+        "source": "Original generated sample"
+      },
+      "path": "documents/engineering/beam-fatigue.pdf",
+      "page_count": 3,
+      "size_bytes": 2207,
+      "sha256": "9096848B6693ADC548A2955E07DEBFC94B4B5BA69CB3B8A5856EBE4957B8ED91"
+    },
+    {
+      "document_id": "3ad4ae2a0540d1b30fb4",
+      "title": "Rotor Balance Field Guide",
+      "category": "Mechanics",
+      "author": "ArchiveLab Demo Team",
+      "date": "2026-12-05",
+      "revision": "demo-1",
+      "keywords": [
+        "rotor",
+        "balance",
+        "vibration"
+      ],
+      "description": "A fictional workshop guide to balancing a small rotor assembly.",
+      "metadata": {
+        "collection": "Synthetic demonstration",
+        "source": "Original generated sample"
+      },
+      "path": "documents/mechanics/rotor-balance.pdf",
+      "page_count": 3,
+      "size_bytes": 2126,
+      "sha256": "6FC60662611AADD51CF073733758F3EAC1B705BE23E621E3A219732AB4CABD76"
+    },
+    {
+      "document_id": "ebf3f909789036ba0202",
+      "title": "Atlas Spring Project Log",
+      "category": "Fictional Project History",
+      "author": "ArchiveLab Demo Team",
+      "date": "2026-12-05",
+      "revision": "demo-1",
+      "keywords": [
+        "atlas",
+        "prototype",
+        "revision"
+      ],
+      "description": "An original fictional history of a small engineering prototype.",
+      "metadata": {
+        "collection": "Synthetic demonstration",
+        "source": "Original generated sample"
+      },
+      "path": "documents/project-history/atlas-spring-log.pdf",
+      "page_count": 4,
+      "size_bytes": 2855,
+      "sha256": "8A26C6C57A6BC55EE368ED67425C726FD0618C6072D3FB641216D5F58AA9C98B"
+    },
+    {
+      "document_id": "56b569be94d59c5689f9",
+      "title": "Orbit Sandbox Experiment",
+      "category": "Simulation",
+      "author": "ArchiveLab Demo Team",
+      "date": "2026-12-05",
+      "revision": "demo-1",
+      "keywords": [
+        "orbit",
+        "simulation",
+        "timestep"
+      ],
+      "description": "A fictional simulation notebook for a toy orbital sandbox.",
+      "metadata": {
+        "collection": "Synthetic demonstration",
+        "source": "Original generated sample"
+      },
+      "path": "documents/simulation/orbit-sandbox.pdf",
+      "page_count": 3,
+      "size_bytes": 2205,
+      "sha256": "6FB9B2A13B8727211D962624EC8261CD2E8705A39A349B668140593F0BEB2F0E"
+    },
+    {
+      "document_id": "cb7071db119c15ce4c82",
+      "title": "Offline Indexer Maintenance Notes",
+      "category": "Software",
+      "author": "ArchiveLab Demo Team",
+      "date": "2026-12-05",
+      "revision": "demo-1",
+      "keywords": [
+        "sqlite",
+        "search",
+        "index"
+      ],
+      "description": "A fictional software note about rebuilding a local full-text index.",
+      "metadata": {
+        "collection": "Synthetic demonstration",
+        "source": "Original generated sample"
+      },
+      "path": "documents/software/indexer-maintenance.pdf",
+      "page_count": 3,
+      "size_bytes": 2236,
+      "sha256": "C3D94A6F172768B1E3D0C5AD8678654272A9ACC70D35EB7321F4263832E58017"
+    }
+  ]
+}

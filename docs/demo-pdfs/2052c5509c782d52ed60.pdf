@@ -1,0 +1,70 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 399 >>
+stream
+BT /F1 18 Tf 54 742 Td (Test setup) Tj /F1 11 Tf
+1 0 0 1 54 706 Tm (This synthetic memo describes a fictional aluminum beam specimen.) Tj
+1 0 0 1 54 681 Tm (The team records span, support spacing, and a repeatable load cycle.) Tj
+1 0 0 1 54 656 Tm (A strain gauge is placed near the centerline for comparison.) Tj
+1 0 0 1 54 631 Tm (No values in this demonstration describe a real structure.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 392 >>
+stream
+BT /F1 18 Tf 54 742 Td (Load sequence) Tj /F1 11 Tf
+1 0 0 1 54 706 Tm (The actuator applies a slow triangular load for each cycle.) Tj
+1 0 0 1 54 681 Tm (The operator checks deflection at fixed load increments.) Tj
+1 0 0 1 54 656 Tm (A second pass repeats the sequence after a cool-down period.) Tj
+1 0 0 1 54 631 Tm (Fatigue is treated as a change in response across repeated cycles.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 419 >>
+stream
+BT /F1 18 Tf 54 742 Td (Review notes) Tj /F1 11 Tf
+1 0 0 1 54 706 Tm (The sample results indicate a stable elastic range in this fiction.) Tj
+1 0 0 1 54 681 Tm (A nonlinear response would trigger a stop and a fixture inspection.) Tj
+1 0 0 1 54 656 Tm (The report stores units, sensor position, and calibration date.) Tj
+1 0 0 1 54 631 Tm (This document is original demonstration content, not engineering advice.) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000259 00000 n 
+0000000708 00000 n 
+0000000834 00000 n 
+0000001276 00000 n 
+0000001402 00000 n 
+0000001871 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+1941
+%%EOF

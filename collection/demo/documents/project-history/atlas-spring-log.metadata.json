@@ -1,0 +1,17 @@
+{
+  "title": "Atlas Spring Project Log",
+  "category": "Fictional Project History",
+  "author": "ArchiveLab Demo Team",
+  "date": "2026-12-05",
+  "revision": "demo-1",
+  "keywords": [
+    "atlas",
+    "prototype",
+    "revision"
+  ],
+  "description": "An original fictional history of a small engineering prototype.",
+  "metadata": {
+    "collection": "Synthetic demonstration",
+    "source": "Original generated sample"
+  }
+}

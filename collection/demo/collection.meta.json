@@ -1,0 +1,28 @@
+{
+  "collection_id": "archivelab-synthetic-demo",
+  "title": "ArchiveLab Synthetic Demonstration Collection",
+  "description": "Original fictional technical records for offline search and PDF-reader demonstration.",
+  "demonstration": true,
+  "metadata_fields": [
+    {
+      "key": "author",
+      "label": "Author"
+    },
+    {
+      "key": "date",
+      "label": "Date"
+    },
+    {
+      "key": "revision",
+      "label": "Revision"
+    },
+    {
+      "key": "keywords",
+      "label": "Keywords"
+    },
+    {
+      "key": "description",
+      "label": "Description"
+    }
+  ]
+}

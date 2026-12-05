@@ -1,0 +1,142 @@
+{
+  "title": "ArchiveLab Synthetic Demonstration Collection",
+  "description": "Original fictional technical records for offline search and PDF-reader demonstration.",
+  "categories": [
+    "Engineering",
+    "Fictional Project History",
+    "Mechanics",
+    "Simulation",
+    "Software"
+  ],
+  "documents": [
+    {
+      "document_id": "2052c5509c782d52ed60",
+      "title": "Beam Fatigue Design Memo",
+      "category": "Engineering",
+      "author": "ArchiveLab Demo Team",
+      "date": "2026-12-05",
+      "revision": "demo-1",
+      "path": "documents/engineering/beam-fatigue.pdf",
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Test setup This synthetic memo describes a fictional aluminum beam specimen. The team records span, support spacing, and a repeatable load cycle. A strain gauge is placed near the centerline for comparison. No values in this demonstration describe a real structure."
+        },
+        {
+          "page": 2,
+          "text": "Load sequence The actuator applies a slow triangular load for each cycle. The operator checks deflection at fixed load increments. A second pass repeats the sequence after a cool-down period. Fatigue is treated as a change in response across repeated cycles."
+        },
+        {
+          "page": 3,
+          "text": "Review notes The sample results indicate a stable elastic range in this fiction. A nonlinear response would trigger a stop and a fixture inspection. The report stores units, sensor position, and calibration date. This document is original demonstration content, not engineering advice."
+        }
+      ],
+      "pdf_url": "demo-pdfs/2052c5509c782d52ed60.pdf"
+    },
+    {
+      "document_id": "3ad4ae2a0540d1b30fb4",
+      "title": "Rotor Balance Field Guide",
+      "category": "Mechanics",
+      "author": "ArchiveLab Demo Team",
+      "date": "2026-12-05",
+      "revision": "demo-1",
+      "path": "documents/mechanics/rotor-balance.pdf",
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Assembly check Inspect the fictional rotor, hub, and fasteners before rotation. Mark the reference angle on the hub and record the setup. A guard stays closed during every powered test. The guide uses invented measurements for interface testing."
+        },
+        {
+          "page": 2,
+          "text": "Vibration survey A sensor records vibration at the bearing housing. The operator compares amplitude at two safe test speeds. A phase mark helps locate a trial mass during the next pass. Stop if the reading exceeds the fictional bench limit."
+        },
+        {
+          "page": 3,
+          "text": "Balance revision A trial mass changes the response in the expected direction. The final note records mass, radius, and angular position. A second operator confirms the repeat measurement. These procedures are a synthetic library example only."
+        }
+      ],
+      "pdf_url": "demo-pdfs/3ad4ae2a0540d1b30fb4.pdf"
+    },
+    {
+      "document_id": "ebf3f909789036ba0202",
+      "title": "Atlas Spring Project Log",
+      "category": "Fictional Project History",
+      "author": "ArchiveLab Demo Team",
+      "date": "2026-12-05",
+      "revision": "demo-1",
+      "path": "documents/project-history/atlas-spring-log.pdf",
+      "page_count": 4,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Project opening The fictional Atlas team starts with a paper sketch and a parts list. The first prototype uses a wooden frame and a borrowed dial indicator. A notebook assigns every revision a short identifier. All people, names, places, and events in this log are invented."
+        },
+        {
+          "page": 2,
+          "text": "Prototype review The first review finds that the bracket flexes during the bench test. A second revision adds a triangular brace and a wider base. The team stores photographs separately from the searchable PDF. The new test repeats the original load path for comparison."
+        },
+        {
+          "page": 3,
+          "text": "Handoff The final workshop note lists open issues and the next owner. A maintenance checklist travels with the prototype. The archive preserves both revisions instead of merging their wording. This fictional history is created solely for ArchiveLab’s demo collection."
+        },
+        {
+          "page": 4,
+          "text": "Closing record The Atlas spring prototype is retired after a successful classroom exercise. Its design notes remain available for local search and PDF reading. The project never existed outside this synthetic sample. No private archive, historical text, or external source was used."
+        }
+      ],
+      "pdf_url": "demo-pdfs/ebf3f909789036ba0202.pdf"
+    },
+    {
+      "document_id": "56b569be94d59c5689f9",
+      "title": "Orbit Sandbox Experiment",
+      "category": "Simulation",
+      "author": "ArchiveLab Demo Team",
+      "date": "2026-12-05",
+      "revision": "demo-1",
+      "path": "documents/simulation/orbit-sandbox.pdf",
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Model assumptions The sandbox uses invented bodies with simplified circular orbits. The simulation advances positions with a fixed timestep. A small timestep reduces visible drift in the rendered path. This example does not model a real mission or astronomical data."
+        },
+        {
+          "page": 2,
+          "text": "Parameter sweep A sweep varies initial speed while holding the radius constant. The output records period, distance, and a compact status label. One deliberately unstable run demonstrates an escape trajectory. The chart uses synthetic values generated for this fictional exercise."
+        },
+        {
+          "page": 3,
+          "text": "Replay notes A saved seed recreates the same initial conditions. The reader can search for timestep, radius, or escape trajectory. Each page is indexed independently so search results can link to pages. The scenario exists only to exercise document navigation."
+        }
+      ],
+      "pdf_url": "demo-pdfs/56b569be94d59c5689f9.pdf"
+    },
+    {
+      "document_id": "cb7071db119c15ce4c82",
+      "title": "Offline Indexer Maintenance Notes",
+      "category": "Software",
+      "author": "ArchiveLab Demo Team",
+      "date": "2026-12-05",
+      "revision": "demo-1",
+      "path": "documents/software/indexer-maintenance.pdf",
+      "page_count": 3,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Fresh database The indexer reads PDF pages and creates a new SQLite database. Each extracted page receives a document identifier and page number. The FTS5 table stores searchable text and category metadata. A build check runs integrity_check before replacing the old generated index."
+        },
+        {
+          "page": 2,
+          "text": "Query handling Search input is tokenized and passed through bound SQL parameters. Exact phrase mode uses a quoted phrase in the FTS query. Category filters use a separate parameter and never SQL string interpolation. A preview build may export text JSON for a separate static demonstration."
+        },
+        {
+          "page": 3,
+          "text": "Maintenance record The operator checks file hashes before opening the library. A document change requires an explicit rebuild of the local index. The log stores routes and status but omits search queries. All scenarios in this note are fictional software examples."
+        }
+      ],
+      "pdf_url": "demo-pdfs/cb7071db119c15ce4c82.pdf"
+    }
+  ]
+}

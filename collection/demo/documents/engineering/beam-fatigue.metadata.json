@@ -1,0 +1,17 @@
+{
+  "title": "Beam Fatigue Design Memo",
+  "category": "Engineering",
+  "author": "ArchiveLab Demo Team",
+  "date": "2026-12-05",
+  "revision": "demo-1",
+  "keywords": [
+    "beam",
+    "fatigue",
+    "strain"
+  ],
+  "description": "A fictional engineering memo about a laboratory beam test.",
+  "metadata": {
+    "collection": "Synthetic demonstration",
+    "source": "Original generated sample"
+  }
+}

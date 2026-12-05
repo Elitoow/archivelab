@@ -1,0 +1,9 @@
+{
+  "collection_root": "collection/demo",
+  "catalog_filename": "collection.json",
+  "index_filename": "search.sqlite",
+  "state_dir": "state",
+  "host": "127.0.0.1",
+  "port": 8765
+}
+
