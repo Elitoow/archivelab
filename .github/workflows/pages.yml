@@ -1,0 +1,71 @@
+name: Publish synthetic Pages demo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Validate and package static synthetic demo
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - name: Validate the synthetic-only payload
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          docs = Path("docs")
+          data = json.loads((docs / "demo-index.json").read_text(encoding="utf-8"))
+          assert "synthetic" in data["title"].lower()
+          assert len(data["documents"]) == 5
+          assert len(data["categories"]) == 5
+          assert len(list((docs / "demo-pdfs").glob("*.pdf"))) == 5
+          html = (docs / "index.html").read_text(encoding="utf-8")
+          assert "STATIC SYNTHETIC PREVIEW" in html
+          assert "does not run Python, SQLite" in html
+          assert "Static demonstration — the full application requires a local Python environment." in html
+          print("Static Pages payload PASS: 5 synthetic PDFs, 5 categories.")
+          PY
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          name: github-pages
+          path: docs/
+          include-hidden-files: true
+          retention-days: 1
+
+  deploy:
+    name: Deploy the uploaded Pages artifact
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the matching artifact
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        with:
+          artifact_name: github-pages

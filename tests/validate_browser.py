@@ -65,6 +65,7 @@ def main():
                 page.wait_for_selector("#doc-count")
                 if page.locator("#doc-count").inner_text() != "5":
                     raise AssertionError("Static preview did not load the five-document demo index.")
+                page.get_by_text("Static demonstration — the full application requires a local Python environment.", exact=True).wait_for()
                 if "search" in filename:
                     page.locator("#query").fill("rotor")
                     page.locator("#search-button").click()

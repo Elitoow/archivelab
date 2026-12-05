@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import ipaddress
 import os
 import shutil
 import tempfile
@@ -8,11 +9,27 @@ import unittest
 import urllib.error
 import urllib.request
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from archivelab.indexer import rebuild_collection
 
-BASE = os.environ.get("ARCHIVELAB_TEST_URL", "http://127.0.0.1:8766")
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def validate_test_base(value: str) -> str:
+    try:
+        parsed = urlsplit(value)
+        address = ipaddress.ip_address(parsed.hostname or "")
+        port = parsed.port
+    except ValueError as exc:
+        raise ValueError("Test endpoint must be a valid IPv4 loopback URL.") from exc
+    if (parsed.scheme != "http" or address.version != 4 or not address.is_loopback or port is None
+            or parsed.username or parsed.password or parsed.path not in ("", "/") or parsed.query or parsed.fragment):
+        raise ValueError("Test endpoint must be an HTTP IPv4 loopback URL with a port and no extra path.")
+    return f"http://{address.compressed}:{port}"
+
+
+BASE = validate_test_base(os.environ.get("ARCHIVELAB_TEST_URL", "http://127.0.0.1:8766"))
 
 
 def request(path: str, data=None, headers=None):
@@ -46,6 +63,13 @@ class ArchiveLabTests(unittest.TestCase):
         self.assertEqual(self.bootstrap["counts"]["pages"], 16)
         self.assertTrue(self.bootstrap["collection"]["demonstration"])
         self.assertEqual(len(self.bootstrap["categories"]), 5)
+
+    def test_test_endpoint_rejects_non_loopback_hosts(self):
+        self.assertEqual(validate_test_base("http://127.0.0.1:8766"), "http://127.0.0.1:8766")
+        for value in ("http://localhost:8766", "https://127.0.0.1:8766", "http://example.com:8766",
+                      "http://127.0.0.1:8766/elsewhere", "file:///tmp/test"):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                validate_test_base(value)
 
     def test_full_text_unicode_phrase_and_category_search(self):
         status, _, raw = request("/api/search?q=rotor&category=Mechanics")

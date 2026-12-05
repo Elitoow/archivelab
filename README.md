@@ -1,6 +1,8 @@
 # ArchiveLab
 
-**Offline Digital Library & Document Search Engine**
+**A local-first digital library for organizing, indexing, searching, and reading PDF document collections without external services.**
+
+[Leia em português brasileiro](README.pt-BR.md) · [Architecture](docs/ARCHITECTURE.md) · [Using your collections](docs/COLLECTIONS.md)
 
 ArchiveLab is a small, local-first application for organizing PDF collections, rebuilding a searchable page index, and browsing documents offline. This experimental candidate uses a Python standard-library HTTP server, a fresh SQLite FTS5 index, plain HTML/CSS/JavaScript, and the browser's built-in PDF viewer.
 
@@ -38,7 +40,7 @@ Search supports Unicode terms, all-term matching, exact phrase search, and categ
 
 ## Static preview
 
-`docs/` is a separate, limited GitHub Pages-compatible preview built from the synthetic collection. It searches a prebuilt JSON export and links to local demo PDFs. It does not run Python, SQLite, imports, or live collection indexing. The full application requires a local Python server and native SQLite FTS5; Pages does not provide that server-side runtime.
+`docs/` is a separate, limited GitHub Pages-compatible preview built from the synthetic collection. It searches a prebuilt JSON export and links to local demo PDFs. It does not run Python, SQLite, imports, or live collection indexing. The full application requires a local Python server and native SQLite FTS5; Pages hosts static files, not this server-side runtime. A deployment workflow is manual and only intended to publish the static synthetic preview.
 
 ## Tests and captures
 
@@ -65,3 +67,7 @@ ArchiveLab makes no external HTTP requests in the application, has no telemetry,
 ## License
 
 Project code is offered under the MIT License. Third-party components retain their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The synthetic demo materials are included solely to exercise the application.
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for the supported scope and private reporting guidance.
