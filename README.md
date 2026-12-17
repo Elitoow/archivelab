@@ -64,6 +64,13 @@ For Chromium screenshots, install the optional browser dependency and a matching
 
 ArchiveLab makes no external HTTP requests in the application, has no telemetry, and does not execute active content from PDFs. It is a local document browser, not a document authoring system. Verify collection provenance and licensing before importing or redistributing documents.
 
+## Project History
+
+- **Public release:** repository created 2026-12-06.
+- **Lineage:** Original development dates are not verified; the repository creation date is the only verified date.
+- **Last verified push:** 2026-12-15. Status: experimental (P0.1).
+- **Development and AI assistance:** Most code was generated with AI coding assistants (including Codex, ChatGPT and Claude) under the owner's direction; some parts were written by the owner. Line-by-line authorship is not claimed. Owner's contribution: requirements, technical direction, domain knowledge, testing, quality evaluation, integration and decisions.
+
 ## License
 
 Project code is offered under the MIT License. Third-party components retain their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The synthetic demo materials are included solely to exercise the application.
